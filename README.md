@@ -1,9 +1,14 @@
-# cpp_mem_alloc
+# C++ Allocator Demo
 
-the plan is to do memory allocator
+A C++17 learning project that implements a minimal allocator template and uses
+it with `std::vector<int>`. It delegates storage to global `operator new` and
+`operator delete`. The current scope is the standard-library allocator
+interface, with no free list or memory pool.
 
-https://johnfarrier.com/custom-allocators-in-c-high-performance-memory-management
-https://www.geeksforgeeks.org/how-to-create-custom-memory-allocator-in-cpp
-https://en.cppreference.com/w/cpp/named_req/Allocator
-https://en.cppreference.com/w/cpp/memory/allocator
-https://github.com/thibault-reigner/userland_slab
+Build and run with GNU Make and g++:
+
+```sh
+make run
+```
+
+The example prints three integers. Use `make clean` to remove the executable.

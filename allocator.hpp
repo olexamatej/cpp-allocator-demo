@@ -2,6 +2,7 @@
 #define ALLOCATOR_HPP
 
 #include <cstddef>
+#include <memory>
 #include <new>
 #include <utility>
 #include <stdexcept>
